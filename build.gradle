@@ -1,4 +1,6 @@
 subprojects {
+    if (!file('Main.java').isFile() || !file('Solution.java').isFile()) return
+
     apply plugin: 'application'
 
     // 하위 디렉터리를 제외한 문제 폴더의 Java 소스
