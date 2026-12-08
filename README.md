@@ -1,14 +1,15 @@
-# java-coding-test
+# 자바 코딩테스트 풀이 기록
+
+## IntelliJ IDEA에서 실행
+
+1. 처음에는 IntelliJ에서 `settings.gradle`을 Gradle 프로젝트로 열고 동기화합니다. Gradle JVM은 JDK 21을 선택합니다.
+2. `programmers/_template/Main.java`를 열어 `main()` 왼쪽의 ▶를 누르면 콘솔에 `5`가 출력됩니다.
+
+## 새 문제 추가
 
 1. `programmers/_template`을 복사해 `programmers/문제번호-문제이름`으로 이름을 바꿉니다.
-2. 프로그래머스에 제출할 코드를 `Solution.java`에 작성합니다. `class Solution`과 `solution()` 시그니처는 제출할 형태 그대로 둡니다.
-3. `Main.java`에서 문제의 `solution()` 시그니처와 예제 입력에 맞게 호출을 수정합니다.
-4. 해당 문제 폴더에서 아래 명령어로 컴파일하고 실행 결과를 확인합니다.
+2. 제출용 코드를 `Solution.java`에 붙여 넣고, `Main.java`의 호출을 문제의 메서드 시그니처와 예제 입력에 맞게 바꿉니다.
+3. IntelliJ의 Gradle 창에서 **Sync All Gradle Projects**를 눌러 새 문제 폴더를 가져옵니다.
+4. 새 폴더의 `Main.java`에서 `main()` 왼쪽의 ▶를 누릅니다.
 
-   ```sh
-   javac Main.java Solution.java
-   java Main
-   ```
-
-5. 프로그래머스에는 `Solution.java`의 코드만 제출합니다.
-6. 막힌 점이 있으면 `NOTE.md`에 한두 줄만 적습니다. 기록할 내용이 없으면 `NOTE.md`를 생략합니다.
+프로그래머스에는 `Solution.java`만 제출합니다. 막힌 점은 `NOTE.md`에 한두 줄 적습니다.

@@ -1,0 +1,9 @@
+rootProject.name = 'java-coding-test'
+
+// 문제별 기본 패키지 클래스의 독립 모듈 구성
+file('programmers').listFiles()?.findAll { dir ->
+    dir.isDirectory() && new File(dir, 'Main.java').isFile() && new File(dir, 'Solution.java').isFile()
+}?.sort { it.name }?.each { dir ->
+    include ":${dir.name}"
+    project(":${dir.name}").projectDir = dir
+}
